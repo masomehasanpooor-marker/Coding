@@ -1,5 +1,6 @@
-# Coding Hosein 
-// MIR HOSEIN - Morse Code
+# Coding
+ code Morse Hosein 
+// HOSEIN - Morse Code
 // Dot = 500 ms
 
 H = 
